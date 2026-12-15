@@ -1,0 +1,50 @@
+name: Gráficos do perfil
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # todo dia às 00:30 de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    env:
+      # Token pessoal (fine-grained, somente leitura) salvo em
+      # Settings > Secrets and variables > Actions > METRICS_TOKEN.
+      # Sem ele os gráficos não são atualizados, para não trocar os números
+      # completos por números só dos repositórios públicos.
+      METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verificar token
+        id: check
+        run: |
+          if [ -z "$METRICS_TOKEN" ]; then
+            echo "METRICS_TOKEN não configurado; gráficos mantidos como estão."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Gerar gráficos
+        if: steps.check.outputs.skip != 'true'
+        run: python scripts/metrics.py
+        env:
+          METRICS_OUT: dist
+
+      - name: Publicar na branch metrics
+        if: steps.check.outputs.skip != 'true'
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: metrics
+          build_dir: dist
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

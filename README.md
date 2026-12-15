@@ -26,6 +26,24 @@ Estudo Análise e Desenvolvimento de Sistemas no IFPI, em Piripiri (PI).
 
 Os outros projetos, incluindo os privados, estão no [portfólio](https://felipedev-portfolio.vercel.app).
 
+### Atividade
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/metrics/activity-dark.svg">
+  <img alt="Atividade no GitHub nos últimos 12 meses: contribuições por mês e por dia da semana" src="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/metrics/activity-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/metrics/pull-requests-dark.svg">
+  <img alt="Pull requests: total com merge e quantidade aberta por mês" src="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/metrics/pull-requests-light.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/metrics/languages-dark.svg">
+  <img alt="Linguagens mais usadas nos meus repositórios" src="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/metrics/languages-light.svg" width="49%">
+</picture>
+
+<sub>Gráficos gerados todo dia por um script próprio neste repositório (<code>scripts/metrics.py</code>).</sub>
+
 ### Ferramentas
 
 **Backend:** Python, Flask, FastAPI, Node.js  
