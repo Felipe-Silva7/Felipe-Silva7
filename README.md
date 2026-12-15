@@ -1,115 +1,59 @@
 <div align="center">
 
-  <!-- Header / Typing SVG -->
-  <a href="https://linkedin.com/in/felipe-silva-backend">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Ol%C3%A1%2C+sou+o+Felipe+Silva+%F0%9F%91%8B;Desenvolvedor+Back-end+Python;+3+Anos+Criando+Solu%C3%A7%C3%B5es+e+APIs;Focado+em+Escalabilidade+e+C%C3%B3digo+Limpo" alt="Typing SVG" />
-  </a>
+# Olá, sou o Felipe 👋
 
-  <p align="center">
-    <strong>Desenvolvedor Back-end Python | +3 Anos de Experiências Práticas/Teóricas | Discente em Análise e Desenvolvimento de Sistemas</strong>
-  </p>
+**Desenvolvedor Backend (Python) · Automação & IA aplicada · Jogos educativos mobile**<br>
+Graduando em Análise e Desenvolvimento de Sistemas no IFPI · Piripiri, PI
 
-  <!-- Badges de Contato, Portfólio e Views -->
-  <p align="center">
-    <a href="https://www.linkedin.com/in/felipe-silva-backend/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://felipedev-portfolio.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfólio_Web-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" />
-    </a>
-    <a href="mailto:fs0987145@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=Felipe-Silva7&color=0284c7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  </p>
+<a href="https://felipedev-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-d4af37?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/felipe-silva-backend/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:antoniopassos.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://felipedev-portfolio.vercel.app/#/cv"><img src="https://img.shields.io/badge/Currículo-1f2937?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Currículo" /></a>
 
 </div>
 
 ---
 
-### 👨‍💻 Sobre Mim
+### Sobre mim
 
-Desenvolvedor Back-end com **mais de 3 anos de experiência prática** construindo aplicações, APIs RESTful e soluções de software desde o início da minha formação técnica (2º ano do Ensino Médio Integrado). Combino sólida disciplina de desenvolvimento com experiência real em projetos, produção acadêmica e compartilhamento de conhecimento.
+- 🎮 **Agora:** desenvolvo jogos educativos mobile em React Native e TypeScript (projeto sob contrato, código privado).
+- 🐍 **Backend:** APIs REST com Python, Flask e FastAPI, do modelo de dados ao deploy.
+- 🤖 **Automação & IA:** fluxos no n8n, RAG e Gemini API aplicados à educação.
+- 🏆 **Hackathons:** 3º lugar no Hackathon IFPI em 2025 e em 2026.
+- 📚 **Publicação:** coautor de capítulo no livro de minicursos do CODEC, publicado pela SBC ([DOI](https://doi.org/10.5753/sbc.18761.2)).
+- 🎤 **Palestrante:** minicursos de Python, Flask e APIs na Campus Party Teresina, no IFPI e no IFCE.
+- 🎯 **Busco:** estágio ou vaga júnior em desenvolvimento backend.
 
-- 🚀 **Trajetória & Experiência (+3 Anos):** Desenvolvimento contínuo de microsserviços, automações e sistemas web práticos desde o ensino médio técnico, com foco em arquitetura limpa e regras de negócio escaláveis.
-- 🎓 **Formação:** Técnico em Informática (**IFPI**) | Cursando **Análise e Desenvolvimento de Sistemas (ADS)**.
-- 📚 **Publicação Científica:** Autor de capítulo de livro de minicursos no **CODEC**, publicado pela **Sociedade Brasileira de Computação (SBC)**.
-- 🎤 **Palestrante & Mentor:** Palestrante na **Campus Party Teresina** e instrutor de minicursos práticos sobre Python, Flask & APIs no IFPI.
-- 🎯 **Foco Atual:** Oportunidades como **Desenvolvedor Back-end (Estágio / Júnior)** para somar com código de qualidade, testes e boas práticas de engenharia de software.
+### Projetos em destaque
 
----
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [**SIGA**](https://github.com/Felipe-Silva7/assistente-educacional) | IA para professores criarem planos de aula alinhados à BNCC. 🥉 Hackathon IFPI 2026 | FastAPI · React · n8n · Gemini · Supabase |
+| [**Culinary API**](https://github.com/Felipe-Silva7/culinary_api_flask) | API REST em camadas (MVC + Service), base do minicurso publicado pela SBC | Flask · Firestore · Docker · Render |
+| [**CORDYCEPS**](https://github.com/Felipe-Silva7/CORDYCEPS-O-PARASITADOR) | Jogo 2D de sobrevivência no navegador ([jogar](https://cordyceps-o-parasitador.vercel.app)) | Phaser 3 · React · TypeScript |
+| [**BioLab Evolution**](https://github.com/Felipe-Silva7/bioLab-Evolution-web) | Jogo educativo de biotecnologia com minigames de PCR e CRISPR | React · Supabase |
+| **Jogos Educativos Mobile** | Série de jogos educativos offline para o Ensino Fundamental 🔒 sob contrato | React Native · Expo · TypeScript · SQLite |
+| [**Portfólio**](https://github.com/Felipe-Silva7/portfolio) | Meu site pessoal | React · TypeScript · Three.js |
 
-### 🛠️ Stack Tecnológica
+Mais projetos, inclusive os privados, estão no [portfólio](https://felipedev-portfolio.vercel.app/).
 
-<table>
-  <tr>
-    <td width="25%" valign="top"><strong>Back-end & Core</strong></td>
-    <td width="75%">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/RESTful_APIs-0284c7?style=flat-square&logo=fastapi&logoColor=white" alt="RESTful APIs" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Bancos de Dados</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>DevOps & Ferramentas</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Cloud & Web</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />
-      <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white" alt="GCP" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-    </td>
-  </tr>
-</table>
+### Stack
 
----
+**Backend:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)<br>
+**Frontend & Mobile:** ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)<br>
+**Dados & Cloud:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)<br>
+**Automação & IA:** ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)<br>
+**Jogos:** ![Phaser](https://img.shields.io/badge/Phaser_3-8A2BE2?style=flat-square&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)<br>
+**Ferramentas:** ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-### 📌 Projetos em Destaque
-
-> 💡 **Nota aos recrutadores e visitantes:** Meus principais sistemas, APIs e arquiteturas de back-end estão **fixados logo abaixo** nesta página, com detalhes sobre regras de negócio, testes e instruções de execução. Você também pode conferir meu [**Portfólio Web Interativo**](https://felipe-silva7.github.io/portfolio/).
-
----
-
-### 📊 Estatísticas do GitHub
+### Atividade
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Felipe-Silva7&theme=tokyonight" alt="Estatísticas de Perfil" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Felipe-Silva7&theme=tokyonight" alt="Linguagens Mais Utilizadas" />
-  <br />
-  <img src="https://streak-stats.demolab.com/?user=Felipe-Silva7&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Felipe-Silva7&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
 </div>
-
----
-
-### 🐍 Snake Eating My Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/output/github-contribution-grid-snake.svg">
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/output/github-contribution-grid-snake.svg" width="100%">
+  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/Felipe-Silva7/Felipe-Silva7/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
-
----
-
-<div align="center">
-  <sub>Desenvolvido com foco em qualidade por <strong>Felipe Silva</strong> • 2026</sub>
-</div>
