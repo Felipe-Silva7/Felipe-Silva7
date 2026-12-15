@@ -1,0 +1,159 @@
+{
+  "generatedAt": "2026-12-15T00:30+00:00",
+  "contributions": {
+    "total": 728,
+    "private": 534,
+    "activeDays": 146,
+    "longestStreak": 10,
+    "months": [
+      {
+        "month": "2026-01",
+        "count": 179
+      },
+      {
+        "month": "2026-02",
+        "count": 9
+      },
+      {
+        "month": "2026-03",
+        "count": 37
+      },
+      {
+        "month": "2026-04",
+        "count": 9
+      },
+      {
+        "month": "2026-05",
+        "count": 21
+      },
+      {
+        "month": "2026-06",
+        "count": 40
+      },
+      {
+        "month": "2026-07",
+        "count": 70
+      },
+      {
+        "month": "2026-08",
+        "count": 86
+      },
+      {
+        "month": "2026-09",
+        "count": 40
+      },
+      {
+        "month": "2026-10",
+        "count": 0
+      },
+      {
+        "month": "2026-11",
+        "count": 114
+      },
+      {
+        "month": "2026-12",
+        "count": 96
+      }
+    ],
+    "weekdays": [
+      79,
+      115,
+      159,
+      90,
+      140,
+      74,
+      71
+    ]
+  },
+  "pullRequests": {
+    "total": 103,
+    "merged": 98,
+    "sample": 100,
+    "medianSize": 692,
+    "perMonth": [
+      {
+        "month": "2026-01",
+        "count": 42
+      },
+      {
+        "month": "2026-02",
+        "count": 3
+      },
+      {
+        "month": "2026-03",
+        "count": 7
+      },
+      {
+        "month": "2026-04",
+        "count": 0
+      },
+      {
+        "month": "2026-05",
+        "count": 0
+      },
+      {
+        "month": "2026-06",
+        "count": 7
+      },
+      {
+        "month": "2026-07",
+        "count": 4
+      },
+      {
+        "month": "2026-08",
+        "count": 2
+      },
+      {
+        "month": "2026-09",
+        "count": 0
+      },
+      {
+        "month": "2026-10",
+        "count": 0
+      },
+      {
+        "month": "2026-11",
+        "count": 1
+      },
+      {
+        "month": "2026-12",
+        "count": 24
+      }
+    ]
+  },
+  "languages": {
+    "repos": 37,
+    "items": [
+      {
+        "name": "Python",
+        "share": 0.30944738397652305,
+        "color": "#3572A5"
+      },
+      {
+        "name": "HTML",
+        "share": 0.24436235731381953,
+        "color": "#e34c26"
+      },
+      {
+        "name": "TypeScript",
+        "share": 0.2274688641342608,
+        "color": "#3178c6"
+      },
+      {
+        "name": "JavaScript",
+        "share": 0.14058441631213098,
+        "color": "#f1e05a"
+      },
+      {
+        "name": "CSS",
+        "share": 0.0714392951461634,
+        "color": "#663399"
+      },
+      {
+        "name": "Outras",
+        "share": 0.0066976831171021295,
+        "color": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="330" viewBox="0 0 412 330" role="img" aria-labelledby="t d">
+<title id="t">Pull requests</title><desc id="d">Todos os meus PRs, incluindo repositórios privados (sem nomes).</desc>
+<style>
+  .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace; }
+  .grow { transform-box: fill-box; transform-origin: bottom; animation: g .7s cubic-bezier(.2,.7,.2,1) both; }
+  .growx { transform-box: fill-box; transform-origin: left; animation: gx .7s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes g { from { transform: scaleY(0); } }
+  @keyframes gx { from { transform: scaleX(0); } }
+  @media (prefers-reduced-motion: reduce) { .grow, .growx { animation: none; } }
+</style>
+<rect x="0.5" y="0.5" width="411" height="329" rx="8" fill="#f6f5f1" stroke="#d9d6cc"/>
+<text x="24" y="38" class="s" font-size="16" font-weight="600" fill="#1b1b19">Pull requests</text>
+<text x="24" y="58" class="s" font-size="12.5" fill="#5a5954">Todos os meus PRs, incluindo repositórios privados (sem nomes).</text>
+<text x="24" y="104" class="s" font-size="24" font-weight="600" fill="#1b1b19">98 de 103</text><text x="24" y="123" class="s" font-size="12" fill="#5a5954">com merge</text>
+<text x="224" y="104" class="s" font-size="24" font-weight="600" fill="#1b1b19">95%</text><text x="224" y="123" class="s" font-size="12" fill="#5a5954">taxa de merge</text>
+<line x1="24" x2="388" y1="146" y2="146" stroke="#d9d6cc"/>
+<text x="24" y="172" class="s" font-size="12" fill="#5a5954">Abertos por mês</text>
+<rect class="grow" style="animation-delay:0ms" x="24" y="196" width="20" height="84" rx="2" fill="#9c3b1b"><title>jan/2026: 42</title></rect>
+<text x="34.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">j</text>
+<text x="34.0" y="190" text-anchor="middle" class="m" font-size="11" fill="#9c3b1b">42</text>
+<rect class="grow" style="animation-delay:35ms" x="55" y="274" width="20" height="6" rx="2" fill="#b9b5a9"><title>fev/2026: 3</title></rect>
+<text x="65.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">f</text>
+<rect class="grow" style="animation-delay:70ms" x="86" y="266" width="20" height="14" rx="2" fill="#b9b5a9"><title>mar/2026: 7</title></rect>
+<text x="96.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">m</text>
+<rect class="grow" style="animation-delay:105ms" x="117" y="278" width="20" height="2" rx="2" fill="#b9b5a9"><title>abr/2026: 0</title></rect>
+<text x="127.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">a</text>
+<rect class="grow" style="animation-delay:140ms" x="148" y="278" width="20" height="2" rx="2" fill="#b9b5a9"><title>mai/2026: 0</title></rect>
+<text x="158.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">m</text>
+<rect class="grow" style="animation-delay:175ms" x="179" y="266" width="20" height="14" rx="2" fill="#b9b5a9"><title>jun/2026: 7</title></rect>
+<text x="189.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">j</text>
+<rect class="grow" style="animation-delay:210ms" x="210" y="272" width="20" height="8" rx="2" fill="#b9b5a9"><title>jul/2026: 4</title></rect>
+<text x="220.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">j</text>
+<rect class="grow" style="animation-delay:245ms" x="241" y="276" width="20" height="4" rx="2" fill="#b9b5a9"><title>ago/2026: 2</title></rect>
+<text x="251.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">a</text>
+<rect class="grow" style="animation-delay:280ms" x="272" y="278" width="20" height="2" rx="2" fill="#b9b5a9"><title>set/2026: 0</title></rect>
+<text x="282.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">s</text>
+<rect class="grow" style="animation-delay:315ms" x="303" y="278" width="20" height="2" rx="2" fill="#b9b5a9"><title>out/2026: 0</title></rect>
+<text x="313.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">o</text>
+<rect class="grow" style="animation-delay:350ms" x="334" y="278" width="20" height="2" rx="2" fill="#b9b5a9"><title>nov/2026: 1</title></rect>
+<text x="344.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">n</text>
+<rect class="grow" style="animation-delay:385ms" x="365" y="232" width="20" height="48" rx="2" fill="#b9b5a9"><title>dez/2026: 24</title></rect>
+<text x="375.0" y="295" text-anchor="middle" class="m" font-size="9.5" fill="#5a5954">d</text>
+<text x="24" y="316" class="s" font-size="12" fill="#5a5954">90 PRs nos últimos 12 meses · mediana de 692 linhas por PR</text>
+</svg>
